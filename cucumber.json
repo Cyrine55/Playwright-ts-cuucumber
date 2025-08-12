@@ -1,0 +1,10 @@
+{
+  "default": {
+    "require": ["./step-definitions/**/*.ts"],
+    
+    "paths": ["./features/**/*.feature"],
+    "format": ["json:reports/cucumber-report.json", "progress"],
+    "requireModule":["ts-node/register"],
+    "publishQuiet": true
+  }
+}

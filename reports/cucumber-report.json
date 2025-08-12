@@ -1,0 +1,89 @@
+[
+  {
+    "description": "En tant qu'utilisateur je veux m'authentifier",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-feature;valid-login",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "Valid Login",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I navigate to the facebook page",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1639600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "I validate the page title",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 437799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "I enter the username as testuser",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 319700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I enter the password as testpassword",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 377699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I click the login button",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 591700
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-feature",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login Feature",
+    "tags": [],
+    "uri": "features\\login.feature"
+  }
+]
