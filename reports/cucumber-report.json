@@ -1,89 +1,130 @@
 [
   {
-    "description": "En tant qu'utilisateur je veux m'authentifier",
+    "description": "    As utiliser je veux authentifier",
     "elements": [
       {
         "description": "",
-        "id": "login-feature;valid-login",
+        "id": "login-outline;login-with-datatable",
         "keyword": "Scenario",
-        "line": 4,
-        "name": "Valid Login",
+        "line": 23,
+        "name": "Login with DataTable",
         "steps": [
           {
             "arguments": [],
             "keyword": "Given ",
-            "line": 5,
+            "line": 6,
             "name": "I navigate to the facebook page",
             "match": {
               "location": "step-definitions\\login-steps.ts:3"
             },
             "result": {
               "status": "passed",
-              "duration": 1639600
+              "duration": 2605800
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
-            "line": 6,
+            "line": 7,
             "name": "I validate the page title",
             "match": {
               "location": "step-definitions\\login-steps.ts:9"
             },
             "result": {
               "status": "passed",
-              "duration": 437799
+              "duration": 476799
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 7,
-            "name": "I enter the username as testuser",
+            "line": 24,
+            "name": "I enter the username as \"username\"",
             "match": {
               "location": "step-definitions\\login-steps.ts:13"
             },
             "result": {
               "status": "passed",
-              "duration": 319700
+              "duration": 552400
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 8,
-            "name": "I enter the password as testpassword",
+            "line": 25,
+            "name": "I enter the password as \"password\"",
             "match": {
-              "location": "step-definitions\\login-steps.ts:19"
+              "location": "step-definitions\\login-steps.ts:20"
             },
             "result": {
               "status": "passed",
-              "duration": 377699
+              "duration": 506599
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "CountryName",
+                      "CountryValue"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Tunis",
+                      "Tunisia"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "KSA",
+                      "Arabie Saoudi"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "And ",
+            "line": 26,
+            "name": "Select country",
+            "match": {
+              "location": "step-definitions\\LoginOutlineStepDef.ts:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2761500
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 9,
+            "line": 31,
             "name": "I click the login button",
             "match": {
-              "location": "step-definitions\\login-steps.ts:24"
+              "location": "step-definitions\\login-steps.ts:26"
             },
             "result": {
               "status": "passed",
-              "duration": 591700
+              "duration": 581799
             }
           }
         ],
-        "tags": [],
+        "tags": [
+          {
+            "name": "@datatable",
+            "line": 22
+          }
+        ],
         "type": "scenario"
       }
     ],
-    "id": "login-feature",
-    "line": 1,
+    "id": "login-outline",
+    "line": 2,
     "keyword": "Feature",
-    "name": "Login Feature",
+    "name": "Login Outline",
     "tags": [],
-    "uri": "features\\login.feature"
+    "uri": "features\\LoginOutline.feature"
   }
 ]

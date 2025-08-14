@@ -1,11 +1,19 @@
 Feature: Login Feature
-En tant qu'utilisateur je veux m'authentifier
+As utiliser je veux authentifier
 
-  Scenario: Valid Login
-    Given I navigate to the facebook page
+Background: Login
+ Given I navigate to the facebook page
     When I validate the page title
-    Then I enter the username as testuser
-    And I enter the password as testpassword
+
+
+
+   Scenario: Valid Login
+    Then I enter the username as "testuser"
+    And I enter the password as "testpassword"
     And I click the login button
 
 
+Scenario: Valid login with different credentials
+Then I enter the username as "username"
+And I enter the password as "password"
+And I click the login button
