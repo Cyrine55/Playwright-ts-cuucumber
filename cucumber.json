@@ -1,6 +1,7 @@
 {
   "default": {
-    "require": ["./step-definitions/**/*.ts"],
+    "require": ["./step-definitions/**/*.ts",
+                "features/hooks/Hooks.ts"],
     
     "paths": ["./features/**/*.feature"],
     "format": ["json:reports/cucumber-report.json", "progress"],

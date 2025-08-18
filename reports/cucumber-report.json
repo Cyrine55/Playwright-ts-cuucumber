@@ -4,22 +4,30 @@
     "elements": [
       {
         "description": "",
-        "id": "login-outline;login-with-datatable",
-        "keyword": "Scenario",
-        "line": 23,
-        "name": "Login with DataTable",
+        "id": "login-outline;valid-login-outline",
+        "keyword": "Scenario Outline",
+        "line": 17,
+        "name": "Valid Login Outline",
         "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 830099
+            }
+          },
           {
             "arguments": [],
             "keyword": "Given ",
             "line": 6,
             "name": "I navigate to the facebook page",
             "match": {
-              "location": "step-definitions\\login-steps.ts:3"
+              "location": "step-definitions\\login-steps.ts:6"
             },
             "result": {
               "status": "passed",
-              "duration": 2605800
+              "duration": 598800
             }
           },
           {
@@ -28,11 +36,205 @@
             "line": 7,
             "name": "I validate the page title",
             "match": {
-              "location": "step-definitions\\login-steps.ts:9"
+              "location": "step-definitions\\login-steps.ts:12"
             },
             "result": {
               "status": "passed",
-              "duration": 476799
+              "duration": 471499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "I enter the usernamevalue \"username\"",
+            "match": {
+              "location": "step-definitions\\LoginOutlineStepDef.ts:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2106399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I enter the passwordvalue \"pass\"",
+            "match": {
+              "location": "step-definitions\\LoginOutlineStepDef.ts:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 803699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I click the login button",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 715400
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 558700
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@outline",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-outline;valid-login-outline",
+        "keyword": "Scenario Outline",
+        "line": 18,
+        "name": "Valid Login Outline",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 462700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I navigate to the facebook page",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 724600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "I validate the page title",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 930800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "I enter the usernamevalue \"username2\"",
+            "match": {
+              "location": "step-definitions\\LoginOutlineStepDef.ts:2"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1375299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I enter the passwordvalue \"pass 2\"",
+            "match": {
+              "location": "step-definitions\\LoginOutlineStepDef.ts:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 701800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I click the login button",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 800100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 471300
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@outline",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-outline;login-with-datatable",
+        "keyword": "Scenario",
+        "line": 23,
+        "name": "Login with DataTable",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 420900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I navigate to the facebook page",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 463299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "I validate the page title",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 413500
             }
           },
           {
@@ -41,11 +243,11 @@
             "line": 24,
             "name": "I enter the username as \"username\"",
             "match": {
-              "location": "step-definitions\\login-steps.ts:13"
+              "location": "step-definitions\\login-steps.ts:16"
             },
             "result": {
               "status": "passed",
-              "duration": 552400
+              "duration": 593999
             }
           },
           {
@@ -54,11 +256,11 @@
             "line": 25,
             "name": "I enter the password as \"password\"",
             "match": {
-              "location": "step-definitions\\login-steps.ts:20"
+              "location": "step-definitions\\login-steps.ts:23"
             },
             "result": {
               "status": "passed",
-              "duration": 506599
+              "duration": 545099
             }
           },
           {
@@ -94,7 +296,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 2761500
+              "duration": 4372500
             }
           },
           {
@@ -103,11 +305,19 @@
             "line": 31,
             "name": "I click the login button",
             "match": {
-              "location": "step-definitions\\login-steps.ts:26"
+              "location": "step-definitions\\login-steps.ts:29"
             },
             "result": {
               "status": "passed",
-              "duration": 581799
+              "duration": 617900
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 411599
             }
           }
         ],
@@ -126,5 +336,214 @@
     "name": "Login Outline",
     "tags": [],
     "uri": "features\\LoginOutline.feature"
+  },
+  {
+    "description": "As utiliser je veux authentifier",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-feature;valid-login",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "Valid Login",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 459500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I navigate to the facebook page",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 375400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "I validate the page title",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 505300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "I enter the username as \"testuser\"",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 456200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I enter the password as \"testpassword\"",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 885599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I click the login button",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 512999
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 460500
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Login",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-feature;valid-login-with-different-credentials",
+        "keyword": "Scenario",
+        "line": 16,
+        "name": "Valid login with different credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 338500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I navigate to the facebook page",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 402899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "I validate the page title",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 394699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "I enter the username as \"username\"",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 426800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "I enter the password as \"password\"",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 345800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "I click the login button",
+            "match": {
+              "location": "step-definitions\\login-steps.ts:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 646799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 728399
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Login",
+            "line": 15
+          },
+          {
+            "name": "@Regression",
+            "line": 15
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-feature",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login Feature",
+    "tags": [],
+    "uri": "features\\login.feature"
   }
 ]
