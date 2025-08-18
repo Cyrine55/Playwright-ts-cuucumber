@@ -3,14 +3,17 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+   "scripts": {
+    "test": "cucumber-js features/login.feature",
+    "report": "ts-node generate-report.ts",
+    "test:report": "npm run test && npm run report"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
     "@cucumber/cucumber": "^12.1.0",
+    "cucumber-html-reporter": "^7.2.0",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.2"
   }
